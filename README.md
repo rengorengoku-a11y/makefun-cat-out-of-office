@@ -1,7 +1,8 @@
 # A cat covers the inbox and reply-alls 63 people by sitting on Enter — 111 characters, chosen from 24 candidates
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--geanvitor1--cat--s--out--of--office--aa7fccc5-blue)](https://make.fun/competitions/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
-[![GitHub repo](https://img.shields.io/badge/GitHub-makefun--cat--out--of--office-black)](https://github.com/rengorengoku-a11y/makefun-cat-out-of-office)
+[![make.fun · u-geanvitor1-cat-s-out-of-office-aa7fccc5](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/rengorengoku-a11y/makefun-cat-out-of-office/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/rengorengoku-a11y/makefun-cat-out-of-office/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
 Entry for the make.fun competition **"Cat's Out-of-Office"**
 (`u-geanvitor1-cat-s-out-of-office-aa7fccc5`): the funniest one-line
